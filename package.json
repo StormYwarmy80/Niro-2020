@@ -1,0 +1,1 @@
+{"name":"niro-health","private":true,"type":"module","scripts":{"test":"node --test test/","start":"python -m http.server 8137 --bind 127.0.0.1"}}
